@@ -1,23 +1,27 @@
+<script setup>
+const students = [
+  { id: 1, name: 'Алия Иванова' },
+  { id: 2, name: 'Борис Петров' },
+  { id: 3, name: 'Вера Сидорова' },
+]
+</script>
+ 
 <template>
-  <q-page class="flex flex-center">
-    <div class="column items-center">
-      <img
-        alt="Quasar logo"
-        src="~@/assets/quasar-logo-vertical.svg"
-        style="width: 200px; height: 200px"
-      />
-
-      <q-btn
-        class="q-mt-md"
-        color="primary"
-        to="/second"
-        label="Go to Second Page"
-        no-caps
-      />
-    </div>
+  <q-page class="q-pa-md">
+    <h4 class="q-mt-none">Список студентов</h4>
+    <q-list bordered separator>
+      <q-item
+        v-for="student in students"
+        :key="student.id"
+        clickable
+        v-ripple
+        :to="{ name: 'student', params: { id: student.id } }"
+      >
+        <q-item-section>{{ student.name }}</q-item-section>
+        <q-item-section side>
+          <q-icon name="chevron_right" />
+        </q-item-section>
+      </q-item>
+    </q-list>
   </q-page>
 </template>
-
-<script setup>
-//
-</script>

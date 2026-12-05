@@ -1,38 +1,19 @@
-# Quasar App (router-demo)
+# Quasar App (router-demo) 
 
-## Install the dependencies
+## Практика 3 — Финальное упражнение 
 
-```bash
-pnpm install
-# or: yarn/npm/bun install
-```
+# Задание для студентов
+1.	Создайте страницу StudentsPage.vue — таблицу студентов с кнопкой «Подробнее» для каждого.
+2.	По нажатию «Подробнее» выполните переход на StudentPage.vue с нужным :id.
+3.	На StudentPage.vue отобразите имя, оценку и рассчитайте статус («Сдал» / «Не сдал», порог 60 баллов).
+4.	Добавьте кнопку «Назад к списку» — программная навигация через router.push("/students").
+5.	Убедитесь, что при вводе несуществующего ID отображается сообщение об ошибке.
+ 
+## Домашнее задание
 
-### Start the app in development mode (HMR, error reporting, etc.)
-
-```bash
-quasar dev
-```
-
-### Format & Lint the files
-
-```bash
-pnpm run lint
-# or: yarn/npm/bun run lint
-```
-
-...or just check formatting & linting:
-
-```bash
-pnpm run lint:check
-# or: yarn/npm/bun run lint:check
-```
-
-### Build the app for production
-
-```bash
-quasar build
-```
-
-### Customize the configuration
-
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-file).
+# Задание
+Расширьте приложение «Студенты» из Практики 3:
+1.	Добавьте страницу AboutPage.vue с кратким описанием проекта и ссылкой на главную.
+2.	Добавьте страницу StudentsPage.vue, но реализуйте поиск по имени: добавьте текстовое поле, фильтруйте таблицу через computed.
+3.	На странице StudentPage.vue добавьте кнопки «Предыдущий» и «Следующий» для навигации между студентами (если предыдущего/следующего нет — кнопка недоступна).
+4.	Если в URL передан несуществующий :id, через 3 секунды автоматически перенаправьте на /students с помощью router.push и setTimeout.
